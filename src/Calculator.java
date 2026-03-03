@@ -66,7 +66,7 @@ public class Calculator {
                     break;
                 }
                 System.out.printf("이전 결과(%.1f)를 사용하시겠습니까? (y/n): %n", result);
-                // TODO : 이전 결과 사용해서 연산하는 기능 만들기
+                // TODOs : 이전 결과 사용해서 연산하는 기능 만들기
             } catch (InputMismatchException e) {
                 System.out.println("숫자를 입력해주세요.");
                 scanner.nextLine();
