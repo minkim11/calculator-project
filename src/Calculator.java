@@ -17,7 +17,7 @@ public class Calculator {
                 selectNum = scanner.nextInt();
             } catch (InputMismatchException e) {
                 System.out.println("숫자를 입력해주세요.");
-                scanner.nextLine();
+                scanner.nextLine(); // 잘못된 입력값 제거
                 continue;
             }
             if (!selectNumList.contains(selectNum)) {
@@ -26,7 +26,7 @@ public class Calculator {
             }
             switch (selectNum) {
                 case 1:
-                    resultList.addAll(cal());
+                    resultList.addAll(cal()); // 계산하기 종료시 계산 이력 리스트에 결과값 추가
                     break;
                 case 2:
                     System.out.println("계산 이력" + resultList);
@@ -78,7 +78,7 @@ public class Calculator {
                 operatorException(operator, operatorList);
             } catch (InputMismatchException e) {
                 System.out.println("숫자를 입력해주세요.");
-                scanner.nextLine();
+                scanner.nextLine(); // 잘못된 입력값 제거
                 continue;
             } catch (Exception e) {
                 System.out.println("연산자를 정확히 입력해주세요." + operatorList);
